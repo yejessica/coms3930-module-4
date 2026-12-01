@@ -10,9 +10,11 @@ then resets for the following train. The ESP32 screen shows the subway line,
 station, direction, and upcoming arrival times. The project uses live MTA data from the [MTA API](https://www.mta.info/developers),  
 processed by a Flask server running on a laptop.
 
-You can read more about my implementation at ++[this blog article](https://app.notion.com/p/Module-4-Tangible-Notification-System-Subway-Arrivals-Tracker-42fd5c8d2dcb8073a7e1d8b702660bd8?source=copy_link)++, which details how this was implemented, my design process, and technical challenges.
+You can read more about my implementation at [this blog article](https://app.notion.com/p/Module-4-Tangible-Notification-System-Subway-Arrivals-Tracker-42fd5c8d2dcb8073a7e1d8b702660bd8?source=copy_link), which details how this was implemented, my design process, and technical challenges.
 
 ## Project Video
+https://github.com/user-attachments/assets/c4e60371-1136-4258-a6b9-27a10b68effd
+
 
 
 
